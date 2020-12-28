@@ -13,3 +13,7 @@ define constants
 form expressions
 
 understand the purposes and uses of the Definitions and Interactions windows in DrRacket
+
+argue that your Scheme code is syntactically correct
+understand the basic syntax of Scheme, including rules for function application, function definition, and constant definition
+be able to trace the substitutions of a Scheme program
