@@ -42,3 +42,6 @@ data type:
 string
 
 Helper Function: `generalize similar expressions`, `express repeated computations`, `avoid long, unreadable function definitions`
+
+constants: `Use constants for readability and flexibility`
+You should understand the reasons for each of the components of the design recipe
