@@ -17,3 +17,28 @@ understand the purposes and uses of the Definitions and Interactions windows in 
 argue that your Scheme code is syntactically correct
 understand the basic syntax of Scheme, including rules for function application, function definition, and constant definition
 be able to trace the substitutions of a Scheme program
+
+***
+The Design Recipe
+Comments
+goals for software design: 
+` compatible, composable, correct,
+durable, efficient, extensible, flexible, maintainable, portable,
+readable, reliable, reusable, scalable, usable, and useful`
+
+design recipe : A development process that leaves behind a written explanation of the development
+design recipe result: 
+`reliability (the function has been tested)`
+`readability (comments make it understandable)`
+
+design recipe components:
+1.contract and conditions
+2.purpose
+3.examples
+4.definition(function header + body)
+5.tests (check-expect, check-within)
+
+data type:
+string
+
+Helper Function: `generalize similar expressions`, `express repeated computations`, `avoid long, unreadable function definitions`
