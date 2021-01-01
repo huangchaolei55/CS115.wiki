@@ -38,11 +38,24 @@ design recipe components:
 4.definition(function header + body)
 5.tests (check-expect, check-within)
 
-data type:
-string
+data type: string
 
 Helper Function: `generalize similar expressions`, `express repeated computations`, `avoid long, unreadable function definitions`
 
 constants: `Use constants for readability and flexibility`
 
 You should understand the reasons for each of the components of the design recipe
+
+
+***
+
+data type: boolean
+comparison: < > = <= >=
+complex relationship: and or not
+substitution rule
+predicates: A predicate is a function that produces a Boolean result
+condition expression:
+substitution rules for conds
+Black-box tests: based on different cases for what is consumed and produced, not on details of code. Good examples will suffice as black-box tests
+White-box tests: exercise all of the code, including at least each line of code and each way that a question of a cond can be made true
+
