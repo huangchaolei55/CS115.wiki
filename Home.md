@@ -50,6 +50,8 @@ You should understand the reasons for each of the components of the design recip
 ***
 
 * data type: boolean
+* * boolean的值是什么？
+* * boolean函数是什么? （= x y）
 * comparison: < > = <= >=
 * complex relationship: and or not
 * substitution rule
