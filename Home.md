@@ -49,13 +49,14 @@ You should understand the reasons for each of the components of the design recip
 
 ***
 
-data type: boolean
-comparison: < > = <= >=
-complex relationship: and or not
-substitution rule
-predicates: A predicate is a function that produces a Boolean result
-condition expression:
-substitution rules for conds
-Black-box tests: based on different cases for what is consumed and produced, not on details of code. Good examples will suffice as black-box tests
-White-box tests: exercise all of the code, including at least each line of code and each way that a question of a cond can be made true
+* data type: boolean
+* comparison: < > = <= >=
+* complex relationship: and or not
+* substitution rule
+* predicates: A predicate is a function that produces a Boolean result
+* condition expression:
+* substitution rules for conds
+* Black-box tests: based on different cases for what is consumed and produced, not on details of code. Good examples will suffice as black-box tests
+* White-box tests: exercise all of the code, including at least each line of code and each way that a question of a cond can be made true
+* data type:symbol
 
