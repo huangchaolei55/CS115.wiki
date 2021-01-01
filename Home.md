@@ -54,7 +54,7 @@ You should understand the reasons for each of the components of the design recip
 * * boolean函数是什么? （= x y）
 * comparison: < > = <= >=
 * complex relationship: and or not
-* substitution rule
+* substitution rule: 利用替代的变量的方法 一步步解析程序
 * predicates: A predicate is a function that produces a Boolean result
 * condition expression:
 * substitution rules for conds
