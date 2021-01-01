@@ -52,10 +52,10 @@ You should understand the reasons for each of the components of the design recip
 * data type: boolean
 * * boolean的值是什么？
 * * boolean函数是什么? （= x y）
-* comparison: < > = <= >=
+* comparison: < > = <= >= string=? string<? equal?
 * complex relationship: and or not
 * substitution rule: 利用替代的变量的方法 一步步解析程序
-* predicates: A predicate is a function that produces a Boolean result
+* predicates: A predicate is a function that produces a Boolean result. (eg. even? between? zero?）
 * condition expression:
 * substitution rules for conds
 * Black-box tests: based on different cases for what is consumed and produced, not on details of code. Good examples will suffice as black-box tests
