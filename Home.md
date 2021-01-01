@@ -61,4 +61,6 @@ You should understand the reasons for each of the components of the design recip
 * Black-box tests: based on different cases for what is consumed and produced, not on details of code. Good examples will suffice as black-box tests
 * White-box tests: exercise all of the code, including at least each line of code and each way that a question of a cond can be made true
 * data type:symbol
+* * symbol are atomic (indivisible), like numbers, 把这个变量看成一个整体，只能用整个来做对比
+* * strings are compuound data, 可以以alphabetic order来对比
 
