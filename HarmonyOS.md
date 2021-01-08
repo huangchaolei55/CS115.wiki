@@ -28,3 +28,9 @@
 * * 开源代码托管 https://openharmony.gitee.com
 * * 应用,硬件开发课程 https://harmonyos.51cto.com
 * * 专业硬件开发 https://bbs.elecfans.com/harmonyos
+
+* 参加开源方式
+* * 代码贡献 https://gitee.com/openharmony/docs
+* * 文档贡献 https://gitee.com/openharmony/docs
+* * 反馈issue https://gitee.com/organizations/openharmony/issues
+* * 订阅关注 dev@openharmony.io 
