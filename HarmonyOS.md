@@ -1,3 +1,5 @@
+
+***
 鸿蒙系统
 
 ***
@@ -15,3 +17,14 @@
 * * * 系统服务层
 * * * 框架层
 * * * 应用层
+
+***
+
+* 鸿蒙开源项目
+* * 开放原子开源基金会 https://www.openatom.org
+* * 开发文档 htts://harmonyos.com
+* * 技术讨论/最新动态 https://developer.huawei.com/consumer
+* * 最新动态 微信公众号 “HarmonyOS_Dev”
+* * 开源代码托管 https://openharmony.gitee.com
+* * 应用,硬件开发课程 https://harmonyos.51cto.com
+* * 专业硬件开发 https://bbs.elecfans.com/harmonyos
